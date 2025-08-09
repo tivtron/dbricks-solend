@@ -20,11 +20,6 @@ declare module 'buffer-layout' {
     export function u40(property?: string): Layout<number>;
     export function u48(property?: string): Layout<number>;
     export function nu64(property?: string): Layout<number>;
-    export function u16be(property?: string): Layout<number>;
-    export function u24be(property?: string): Layout<number>;
-    export function u32be(property?: string): Layout<number>;
-    export function u40be(property?: string): Layout<number>;
-    export function u48be(property?: string): Layout<number>;
     export function nu64be(property?: string): Layout<number>;
     export function s8(property?: string): Layout<number>;
     export function s16(property?: string): Layout<number>;
